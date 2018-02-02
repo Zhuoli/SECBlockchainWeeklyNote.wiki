@@ -4,17 +4,17 @@ https://solidity.readthedocs.io/en/develop/
 Example project: https://github.com/ConsenSys/Tokens
 
 
-###Truffle 是个 Etherum 开发框架，
-###Solidity是开发语言
+* Truffle 是个 Etherum 开发框架，
+* Solidity是开发语言
 
-### 用Truffle unbox MetaCoin  可以快速创建一个MetaCoin并在 Ganache 模拟的测试网上测试.
+* 用Truffle unbox MetaCoin  可以快速创建一个MetaCoin并在 Ganache 模拟的测试网上测试.
 
 测试步骤: 
-  1: Ganache-cli 启动测试以太网
-  2： MetaCoin config files填写测试网ip & port
-  3: $truffle compile  $truffle migrate 部署smart contract到测试网络
-  4: $truffle test TestMetacoin.sol 发布智能合约MetaCoin instance 并记下最后一个instance address
-  5: 将地址写入如下代码中 运行。
+1. Ganache-cli 启动测试以太网
+1. MetaCoin config files填写测试网ip & port
+1. $truffle compile  $truffle migrate 部署smart contract到测试网络
+1. $truffle test TestMetacoin.sol 发布智能合约MetaCoin instance 并记下最后一个instance address
+1. 将地址写入如下代码中 运行。
 
 
 `var MetaCoin = artifacts.require("./MetaCoin.sol");`

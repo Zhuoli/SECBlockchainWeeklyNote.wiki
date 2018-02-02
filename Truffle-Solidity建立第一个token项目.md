@@ -17,24 +17,24 @@ Solidity是开发语言
   5: 将地址写入如下代码中 运行。
 
 
-var MetaCoin = artifacts.require("./MetaCoin.sol");
+`var MetaCoin = artifacts.require("./MetaCoin.sol");`
 
-contract('MetaCoin', function(accounts) {
-	var account_one=accounts[0];
-	var account_two=accounts[1];
-    var meta;
-	MetaCoin.at('0x06fa12c8cce034ecbbc962804229bbd36443c4b1').then(function(instance) {
-    	meta=instance;
-    	//return meta.sendCoin(account_two, 10, {from: account_one});
-    	console.log(account_one);
-    	console.log(account_two);
-    	meta.sendCoin(account_two, 10, {from: account_one});
-    	return meta.getBalance.call(account_one)
-	}).then(function(balance) {
-  		// If this callback is called, the transaction was successfully processed.
-  		// alert("Transaction successful!")
-  		console.log(balance.toNumber());
-	}).catch(function(e) {
-		console.log("Something wrong: " +e)
-  // There was an error! Handle it.
-	})})
+`contract('MetaCoin', function(accounts) {`
+	`var account_one=accounts[0];`
+	`var account_two=accounts[1];`
+    `var meta;`
+	`MetaCoin.at('0x06fa12c8cce034ecbbc962804229bbd36443c4b1').then(function(instance) {`
+    	`meta=instance;`
+    	`//return meta.sendCoin(account_two, 10, {from: account_one});`
+    	`console.log(account_one);`
+    	`console.log(account_two);`
+    	`meta.sendCoin(account_two, 10, {from: account_one});`
+    	`return meta.getBalance.call(account_one)`
+	`}).then(function(balance) {`
+  		`// If this callback is called, the transaction was successfully processed.`
+  		`// alert("Transaction successful!")`
+  		`console.log(balance.toNumber());`
+	`}).catch(function(e) {`
+		`console.log("Something wrong: " +e)`
+  `// There was an error! Handle it.`
+	`})})`

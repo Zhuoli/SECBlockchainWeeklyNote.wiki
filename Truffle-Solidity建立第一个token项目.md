@@ -4,10 +4,10 @@ https://solidity.readthedocs.io/en/develop/
 Example project: https://github.com/ConsenSys/Tokens
 
 
-Truffle 是个 Etherum 开发框架，
-Solidity是开发语言
+###Truffle 是个 Etherum 开发框架，
+###Solidity是开发语言
 
-用Truffle unbox MetaCoin  可以快速创建一个MetaCoin并在 Ganache 模拟的测试网上测试.
+### 用Truffle unbox MetaCoin  可以快速创建一个MetaCoin并在 Ganache 模拟的测试网上测试.
 
 测试步骤: 
   1: Ganache-cli 启动测试以太网
